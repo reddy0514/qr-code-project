@@ -1,0 +1,17 @@
+<!-- templates/register.html -->
+{% extends "base.html" %}
+{% block content %}
+<h2 class="center">Register</h2>
+
+<form method="post">
+    <input type="text" name="username" placeholder="Username" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <button type="submit">Create Account</button>
+</form>
+
+<p class="center">
+    Already have an account?
+    <a href="/login">Login</a>
+</p>
+{% endblock %}

@@ -1,0 +1,26 @@
+<!-- templates/dashboard.html -->
+{% extends "base.html" %}
+{% block content %}
+<h2>Welcome {{ user }}</h2>
+
+<form method="post">
+    <input type="text" name="data" placeholder="Enter text or URL" required>
+    <button type="submit">Generate QR</button>
+</form>
+
+{% if qr_image %}
+    <img src="{{ qr_image }}">
+    <p class="center success">{{ qr_text }}</p>
+{% endif %}
+
+<hr>
+
+<p><a href="/reader">Read QR</a></p>
+<p><a href="/logs">View Logs</a></p>
+
+{% if role == 'admin' %}
+<p><a href="/admin">Admin Panel</a></p>
+{% endif %}
+
+<p><a href="/logout">Logout</a></p>
+{% endblock %}

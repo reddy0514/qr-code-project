@@ -1,0 +1,23 @@
+<!-- templates/admin.html -->
+{% extends "base.html" %}
+{% block content %}
+<h2 class="center">Admin Panel</h2>
+
+<table border="1" width="100%" cellpadding="8">
+<tr>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Role</th>
+</tr>
+
+{% for user in users %}
+<tr>
+    <td>{{ user[0] }}</td>
+    <td>{{ user[1] }}</td>
+    <td>{{ user[2] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<p class="center"><a href="/dashboard">Back</a></p>
+{% endblock %}

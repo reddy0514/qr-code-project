@@ -1,0 +1,9 @@
+# requirements.txt
+
+flask
+mysql-connector-python
+qrcode
+pillow
+pyzbar
+werkzeug
+gunicorn
